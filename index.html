@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aathavan Portfolio</title>
+
+  <!-- External Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" />
+  <link rel="stylesheet" href="aathav.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-container">
+      <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+        <span>Portfolio</span>
+      </div>
+
+      <header>
+
+        <div class="links">
+          <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="#home">Home</a>
+          </div>
+          <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="#about">About</a>
+          </div>
+          <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a
+              href="#skills">Skills</a></div>
+          <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a
+              href="#services">Services</a></div>
+          <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a
+              href="#certificates">Certificates</a></div>
+          <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a
+              href="#contact">Contact Us</a></div>
+        </div>
+        <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+    </div>
+    </header>
+
+
+
+    <div class="dropdown">
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact Us</a>
+        <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+      </div>
+    </div>
+  </nav>
+  <main>
+
+    <!-- Home Section -->
+
+    <section id="home" class="section">
+      <h2 class="Home" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">Home</h2>
+      <div class="main-container">
+        <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+          <img src="phoyo.jpeg" alt="Aathavan" />
+        </div>
+        <div class="content">
+          <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">Hello I'm <span>Aathavan</span></h1>
+          <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">I'm a
+            <span></span></div>
+          <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000"> **Welcome to my portfolio. I’m always
+            working to “level up” my skills.I have innovating ideas to develop projects and solving real-world problems.
+            Every line of code I write brings an idea one step closer to reality.** </p>
+          <div class="social-links" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="1200">
+            <a href="https://github.com/AATH7555/AATH7555.git"><i class="fa-brands fa-square-github"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61578834276395"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/aathavan-s-5874522b6"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://wa.me/9344641738"><i class="fa-brands fa-square-whatsapp"></i></a>
+          </div>
+          <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1300">
+            <a href="resume.pdf" download><button>Download CV</button></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+
+    <section id="about" class="section">
+      <h2>About</h2>
+
+
+
+      <h3 style="text-align:center; color:var(--accent); margin-top:30px;">Achievements</h3>
+      <div class="achievement-grid" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+        <div class="achievement-item">50+ Frontend </div>
+        <div class="achievement-item">10+ Full Stack </div>
+        <div class="achievement-item">20+ AI Tools </div>
+        <div class="achievement-item">10+ Data Analysis </div>
+      </div>
+      </div>
+
+
+      <h3 style="text-align:center; color:var(--accent); margin-top:50px;">Mini Projects</h3>
+      <div class="project-boxes" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+        <div class="project-box project1">AI Camera</div>
+        <div class="project-box project2">Shopping Zone</div>
+        <div class="project-box project3">Language Translation</div>
+        <div class="project-box project4">QR Code</div>
+        <div class="project-box project5">Quiz app</div>
+      </div>
+      </div>
+
+
+      <h3 style="text-align:center; color: var(--hover); margin-top: 50px;">My Education</h3>
+      <div class="achievement-grid" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+        <div class="achievement-item">B.E. Computer Science Engineering - 2023–2027</div>
+        <div class="achievement-item">Higher Secondary - 2021–2023</div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+
+    <section id="skills" class=" section">
+      <h2>My Skills</h2>
+      <div class="achievement-grid" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+        <div class="achievement-item" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="200">
+          <img src="html css.jpeg" alt="HTML, CSS, JavaScript" style="width: 160px; height: 100px;">
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+        <div class="achievement-item" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="400">
+          <img src="download (1).jpg.jpeg" alt="Python, Flask" style="width: 160px; height: 100px;">
+          <p>Python, Flask</p>
+        </div>
+        <div class="achievement-item" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="600">
+          <img src="combination-of-node.js-with-react-js-1.jpeg" alt="React, Node.js"
+            style="width: 160px; height: 100px;">
+          <p>React, Node.js</p>
+        </div>
+        <div class="achievement-item" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="800">
+          <img src="download (2).jpeg" alt="SQL, MongoDB" style="width: 160px; height: 100px;">
+          <p>SQL, MongoDB</p>
+        </div>
+
+        <div class="achievement-item" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="1000">
+          <img src="download (3).jpeg" alt="Java" style="width: 160px; height: 100px;">
+          <p>Java</p>
+        </div>
+
+        <div class="achievement-item" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="1200">
+          <img src="php.jpeg" alt="PHP" style="width: 160px; height: 100px;">
+          <p>PHP</p>
+        </div>
+        <div class="achievement-item" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="1400">
+          <img src="ai.jpeg" alt="AIML" style="width: 160px; height: 100px;">
+          <p>AIML</p>
+        </div>
+        <div class="achievement-item" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="1600">
+          <img src="WhatsApp Image 2026-02-22 at 10.11.54 AM.jpeg" alt="App Development"
+            style="width: 160px; height: 100px;">
+          <p>App Development</p>
+        </div>
+
+    </section>
+
+    <!-- Services Section -->
+
+    <section id="services" class="section">
+      <h2>My Services</h2>
+      <div class="future-boxes" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+        <div class="future-box" data-aos="flip-up" data-aos-duration="1000" data-aos-delay="200">Web Development</div>
+        <div class="future-box" data-aos="flip-up" data-aos-duration="1000" data-aos-delay="400">UI/UX Development</div>
+        <div class="future-box" data-aos="flip-up" data-aos-duration="1000" data-aos-delay="600">App Development</div>
+        <div class="future-box" data-aos="flip-up" data-aos-duration="1000" data-aos-delay="800">Machine Learning</div>
+        <div class="future-box" data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000">AI integration</div>
+        <div class="future-box" data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1200">Serverless
+          architecture</div>
+        <div class="future-box" data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1400">Konstant Infosolutions
+        </div>
+        <div class="future-box" data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1600">Softweb Solutions
+        </div>
+
+
+      </div>
+    </section>
+
+
+
+
+    <!-- Certificates Section -->
+
+    <section id="certificates" class="section">
+      <h2>My Certificates</h2>
+      <div class="certificate-gallery" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+        <img src="certificate 1.jpeg" alt="Certificate 1" data-aos="zoom-in" data-aos-duration="1000"
+          data-aos-delay="200" />
+        <img src="certificate 2.jpeg" alt="Certificate 2" data-aos="zoom-in" data-aos-duration="1000"
+          data-aos-delay="400" />
+        <img src="certificate 3.jpeg" alt="Certificate 3" data-aos="zoom-in" data-aos-duration="1000"
+          data-aos-delay="600" />
+        <img src="certificate.jpeg" alt="Certificate 4" data-aos="zoom-in" data-aos-duration="1000"
+          data-aos-delay="800" />
+        <img src="full.jpeg" alt="Certificate 5" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="1000" />
+        <img src="cer 6.jpeg" alt="Certificate 6" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="1200" />
+        <img src="mongodb.jpeg" alt="MongoDB certification" data-aos="zoom-in" data-aos-duration="1000"
+          data-aos-delay="1400" />
+        <img src="cer 4.jpeg" alt="Certificate 8" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="1600" />
+      </div>
+    </section>
+
+
+
+
+    <!-- Contact Section -->
+
+    <section id="contact" class="section">
+      <h2>Contact Me</h2>
+      <div class="contact-container" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+        <div class="contact-form">
+          <p style="color: rgb(235, 46, 156);">Send me a message and I'll get back to you!</p>
+          <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <input type="email" id="email" placeholder="Your Email" required />
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+            <p id="statusMessage" style="margin-top: 10px; text-align: center;"></p>
+          </form>
+        </div>
+        <div class="contact-info">
+          <div class="contact-box">
+            <h3>Email</h3>
+            <p>aathavan917@gmail.com</p>
+          </div>
+          <div class="contact-box">
+            <h3>Phone</h3>
+            <p>9344641738</p>
+          </div>
+          <div class="contact-box">
+            <h3>Location</h3>
+            <p>Thiruvannamalai, Tamil Nadu, India</p>
+          </div>
+        </div>
+        <div class="contact-photo">
+          <img src="itachi.jpeg" alt="Your Photo" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 S. Aathavan. All rights reserved.</p>
+  </footer>
+
+  <!-- AOS Animation Script -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({ offset: 0 });
+  </script>
+
+  <!-- Hamburger Menu Script -->
+  <script>
+    function hamburg() {
+      const navbar = document.querySelector(".dropdown");
+      navbar.style.transform = "translateY(0px)";
+    }
+
+    function cancel() {
+      const navbar = document.querySelector(".dropdown");
+      navbar.style.transform = "translateY(-500px)";
+    }
+  </script>
+
+  <!-- Navbar Scroll Response Script -->
+  <script>
+    window.addEventListener('scroll', function () {
+      const nav = document.querySelector('nav');
+      if (window.scrollY > 50) {
+        nav.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+        nav.style.backdropFilter = 'blur(10px)';
+      } else {
+        nav.style.backgroundColor = 'transparent';
+        nav.style.backdropFilter = 'none';
+      }
+    });
+  </script>
+
+  <!-- Contact Form Script -->
+  <script>
+    const contactForm = document.getElementById('contactForm');
+    const statusMessage = document.getElementById('statusMessage');
+
+    contactForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+
+      statusMessage.textContent = 'Sending...';
+      statusMessage.style.color = 'blue';
+
+      try {
+        const response = await fetch('http://localhost:3000/send-email', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            name: name,
+            email: email,
+            message: message
+          })
+        });
+
+        const result = await response.json();
+
+        if (response.ok) {
+          statusMessage.textContent = 'Message sent successfully! I\'ll get back to you soon.';
+          statusMessage.style.color = 'green';
+          contactForm.reset();
+        } else {
+          statusMessage.textContent = 'Error sending message. Please try again.';
+          statusMessage.style.color = 'red';
+        }
+      } catch (error) {
+        console.error('Error:', error);
+        statusMessage.textContent = 'Error sending message. Please check if the server is running.';
+        statusMessage.style.color = 'red';
+      }
+    });
+  </script>
+
+</body>
+
+</html>

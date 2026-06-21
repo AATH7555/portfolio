@@ -1,0 +1,588 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+    --bg-color: #0d0d0d;
+    --text-color: #f0f0f0;
+    --accent: rgb(109, 67, 0);
+    --hover: #ff006e;
+}
+
+body.light-mode {
+    --bg-color: #f0f0f0;
+    --text-color: #111;
+    --accent: #0077ff;
+    --hover: #ff5722;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: linear-gradient(to right, rgb(255, 255, 255), rgb(254, 215, 173));
+    color: var(--text-color);
+    transition: background-color 0.1s, color 0.4s;
+}
+
+
+    
+
+  /* NAVBAR */
+nav {
+    width: 100%;
+    height: 10vh;
+    position: fixed; /* Always stays at top */
+    top: 0;
+    left: 0;
+    z-index: 999; /* Always above other elements */
+    background-color: transparent; /* Initially transparent */
+    
+    
+}
+
+/* Push body down so content is not hidden under fixed nav */
+body {
+    padding-top: 5vh;
+}
+
+section {
+    padding-top: 12vh; /* slightly bigger than nav height */
+}
+
+
+ 
+.section h2 {
+    text-align: center;
+    font-size: 36px;
+    color: var(--accent);
+    animation: glowText 2s infinite ease-in-out;
+  }
+
+
+.nav-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    color: black;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.logo span {
+    color: var(--accent);
+    text-shadow: 0 0 10px var(--accent);
+}
+
+
+
+.hamburg.cancel {
+    cursor: pointer;
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    color: black;
+    font-size: 2rem;
+    display: none;
+}
+
+.nav-container .links {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.nav-container .links a {
+    position: relative;
+    font-size: 1.2rem;
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s linear;
+}
+
+.nav-container .links a::before {
+    position: absolute;
+    content: "";
+    bottom: -3px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: var(--accent);
+    transition: 0.2s linear;
+}
+
+.nav-container .links a:hover::before {
+    width: 100%;
+}
+
+.nav-container .links a:hover {
+    color: var(--accent);
+}
+
+.contact-btn {
+    background-color: transparent;
+    padding: 5px 20px;
+    border-radius: 20px;
+    border: 2px solid var(--accent);
+    transition: 0.3s linear;
+    cursor: pointer;
+}
+
+.contact-btn a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s linear;
+}
+
+.contact-btn:hover a {
+    background-color: var(--accent);
+    color: white;
+}
+
+/* DROPDOWN (Mobile) */
+.dropdown {
+    z-index: 100;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: auto;
+    backdrop-filter: brightness(40%) blur(3px);
+    box-shadow: 0 0 20px black;
+    transition: 0.2s linear;
+    display: none;
+    flex-direction: column;
+}
+
+.dropdown .links a {
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    align-items: center;
+    text-decoration: none;
+    transition: 0.2s linear;
+}
+
+.dropdown .links a:hover {
+    background-color: var(--accent);
+}
+
+/* SECTIONS */
+section {
+    width: 100%;
+    min-height: 90vh;
+}
+
+.main-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.main-container .image {
+    width: 45%;
+}
+
+.main-container .image img {
+    width: 70%;
+}
+
+.main-container .content {
+    color: black;
+    width: 40%;
+    min-height: 100px;
+}
+
+.content h1 {
+    font-size: clamp(1rem, 2rem + 5vw, 3rem);
+}
+
+.content h1 span {
+    color: var(--accent);
+    text-shadow: 0 0 10px var(--accent);
+}
+
+.content .typewriter {
+    font-weight: 500;
+    font-size: clamp(1rem, 5vw, 2.5rem);
+}
+
+.content .typewriter span {
+    display: inline-block;
+    white-space: nowrap;
+    color: var(--accent);
+    font-size: 2.5rem;
+    text-shadow: 0 0 5px var(--accent);
+    position: relative;
+    transition: 0.3s linear;
+}
+
+.typewriter span::before {
+    content: "Developer"; 
+    animation: words 5s infinite;
+}
+
+.content .typewriter span::after {
+    content: "";
+    position: absolute;
+    right: -8px;
+    top: 5%;
+    width: 3px;
+    height: 90%;
+    background-color: var(--accent);
+    animation: cursor 0.6s ease-in-out infinite;
+}
+
+@keyframes cursor {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+@keyframes words{
+    0%,33%{ content: "FullStack Developer"; }
+    34%,66%{ content: " Web Designer"; }
+    67%,100%{ content: "Software Engineers"; }
+}
+
+.content p {
+    font-size: clamp(0.4rem, 0.2rem + 9vw, 1rem);
+    margin: 10px 0;
+}
+
+.social-links i {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width:3rem;
+    height:3rem;
+    background-color: transparent;
+    border: 0.2rem solid var(--accent);
+    border-radius: 50%;
+    color: var(--accent);
+    margin: 5px 10px;
+    font-size:1.5rem;
+    transition:0.2s linear;
+}
+
+.social-links i:hover {
+    scale: 1.3;
+    color: white;
+    background-color: var(--accent);
+    filter: drop-shadow(0 0 10px var(--accent));
+}
+
+.content button {
+    width: 40%;
+    height: 6vh;
+    margin: 30px;
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    font-size: 100%;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.2s linear;
+    cursor: pointer;
+}
+
+.content button:hover{
+    scale: 1.1;
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    background-color: transparent;
+    box-shadow: 0 0 40px var(--accent);
+}
+
+/* ACHIEVEMENTS & PROJECTS */
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 5px;
+}
+
+.achievement-man {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 1px;
+    
+    
+
+}
+
+
+
+.achievement-item {
+    background-color: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid rgb(235, 46, 156);
+    box-shadow: 0 0 20px rgb(235, 46, 156);
+    font-size: 18px;
+    text-align: center;
+    transition: all 0.4s;
+    cursor: pointer;
+}
+
+.achievement-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgb(235, 46, 156), 0 0 30px rgb(235, 46, 156);
+}
+
+.project-boxes, .future-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 8px;
+}
+.future-box {
+    width: 220px;
+    height: 120px;
+    border-radius: 10px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    animation: glow 2s infinite ease-in-out;
+    transition: transform 0.3s;
+    text-align: center;
+    padding: 1px;
+    cursor: pointer;
+}
+
+
+.project-box {
+    width: 200px;
+    height: 100px;
+    border-radius: 10px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    animation: glow 2s infinite ease-in-out;
+    transition: transform 0.3s;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+}
+
+
+.project-box:hover, .future-box:hover {
+    transform: scale(1.05);
+}
+
+/* Make images fluid and improve general responsiveness */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Certificate gallery basic responsive layout */
+.certificate-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    padding: 12px;
+}
+
+/* Contact container defaults */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 320px 220px;
+    gap: 20px;
+    align-items: start;
+    padding: 20px;
+}
+
+/* Mobile / smaller screens */
+@media (max-width: 900px) {
+    .nav-container .links { display: none; }
+    .hamburg { display: block; cursor: pointer; color: black; font-size: 1.6rem; }
+    .nav-container { justify-content: space-between; padding: 0 1rem; }
+    .dropdown { display: flex; transform: translateY(-500px); }
+
+    .main-container { flex-direction: column; gap: 20px; padding: 20px; }
+    .main-container .image { width: 80%; }
+    .main-container .image img { width: 100%; }
+    .main-container .content { width: 100%; }
+
+    .content button { width: auto; padding: 10px 20px; margin: 20px 0; }
+
+    .contact-container { grid-template-columns: 1fr; }
+    .contact-photo img { width: 100%; border-radius: 8px; }
+
+    .achievement-grid { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+    .content .typewriter span { font-size: 1.8rem; }
+}
+
+@media (max-width: 600px) {
+    nav { height: auto; padding: 0.6rem 0; }
+    .logo { font-size: 1.4rem; }
+    .nav-container .links { gap: 1rem; }
+    .nav-container .links a { font-size: 1rem; }
+
+    .main-container { padding-top: 2rem; }
+    .content h1 { font-size: 1.4rem; }
+    .content .typewriter { font-size: 1.1rem; }
+    .content .typewriter span { font-size: 1.2rem; }
+
+    .future-box, .project-box { width: 140px; height: 90px; font-size: 16px; }
+}
+
+/* Ensure dropdown close icon is visible on mobile */
+.dropdown .cancel { position: absolute; right: 18px; top: 18px; font-size: 1.6rem; color: white; cursor: pointer; }
+
+
+.project1 { background-color: #ff4c4c; }
+.project2 { background-color: #4cff87; }
+.project3 { background-color: #4ca6ff; }
+.project4 { background-color: #ffae4c; }
+.project5 { background-color: #b94cff; }
+
+.future-box {
+    background-color: #1a1a1a;
+    border: 2px solid rgb(228, 134, 134);
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 5px rgb(235, 46, 156); }
+    50% { box-shadow: 0 0 20px rgb(235, 46, 105), 0 0 30px rgb(235, 46, 105); }
+    100% { box-shadow: 0 0 5px rgb(235, 46, 105); }
+}
+
+/* CERTIFICATES */
+.certificate-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+    padding: 24px;
+    justify-items: center;
+}
+
+.certificate-gallery img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid rgb(235, 46, 156);
+    box-shadow: 0 0 15px rgb(235, 46, 156);
+}
+
+@media (max-width: 600px) {
+    .certificate-gallery {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        padding: 16px;
+    }
+}
+
+/* CONTACT */
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.contact-form, .contact-info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+    background-color: #00f7ff;
+    border: none;
+    border-radius: 5px;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-box {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    animation: glow 2s infinite ease-in-out;
+}
+
+.contact-photo img {
+    width: 260px;
+    border-radius: 50%;
+    border: 3px solid rgb(235, 46, 156);
+    box-shadow: 0 0 30px rgb(235, 46, 156);
+}
+
+/* FOOTER */
+footer {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+    color: #888;
+}
+
+/* RESPONSIVE */
+@media (max-width: 884px) {
+    .main-container {
+        flex-direction: column;
+    }
+    .hamburg.cancel {
+        display: block;
+    }
+    .main-container .content {
+        width: 80%;
+    }
+    .social-links i {
+        width: 2.5rem;
+        height: 2.5rem;
+        font-size: 1.5rem;
+    }
+    .main-container .image {
+        width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-container .links {
+        display: none;
+    }
+    .hamburg.cancel {
+        display: block;
+    }
+    .dropdown {
+        display: flex;
+    }
+}
